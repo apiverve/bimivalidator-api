@@ -66,6 +66,9 @@ class BimivalidatorData {
   BimivalidatorDataVmcCertificate? vmcCertificate;
   List<dynamic>? issuesFound;
   bool? valid;
+  bool? declined;
+  String? organizationalDomain;
+  String? policySource;
 
   BimivalidatorData({
     this.host,
@@ -78,6 +81,9 @@ class BimivalidatorData {
     this.vmcCertificate,
     this.issuesFound,
     this.valid,
+    this.declined,
+    this.organizationalDomain,
+    this.policySource,
   });
 
   factory BimivalidatorData.fromJson(Map<String, dynamic> json) => BimivalidatorData(
@@ -91,6 +97,9 @@ class BimivalidatorData {
       vmcCertificate: json['vmc_certificate'] != null ? BimivalidatorDataVmcCertificate.fromJson(json['vmc_certificate']) : null,
       issuesFound: (json['issues_found'] as List?)?.cast<dynamic>(),
       valid: json['valid'],
+      declined: json['declined'],
+      organizationalDomain: json['organizationalDomain'],
+      policySource: json['policySource'],
     );
 }
 
