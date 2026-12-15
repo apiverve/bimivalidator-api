@@ -104,22 +104,25 @@ print(result)
     "host": "ebay.com",
     "bimi_host": "default._bimi.ebay.com",
     "has_bimi_record": true,
-    "bimi_record": "v=BIMI1;l=https://vmc.digicert.com/2b7216dc-27d2-4fbd-8472-f68790117238.svg;a=https://vmc.digicert.com/2b7216dc-27d2-4fbd-8472-f68790117238.pem",
+    "bimi_record": "v=BIMI1;l=https://vmc.digicert.com/9e57aa28-3230-463f-b92e-ba8cd5612c17.svg;a=https://vmc.digicert.com/9e57aa28-3230-463f-b92e-ba8cd5612c17.pem",
     "bimi_records_count": 1,
     "version": "BIMI1",
     "svg_logo": {
-      "url": "https://vmc.digicert.com/2b7216dc-27d2-4fbd-8472-f68790117238.svg",
+      "url": "https://vmc.digicert.com/9e57aa28-3230-463f-b92e-ba8cd5612c17.svg",
       "status_code": 200,
       "valid": true,
-      "file_size_bytes": 1518
+      "file_size_bytes": 1529
     },
     "vmc_certificate": {
-      "url": "https://vmc.digicert.com/2b7216dc-27d2-4fbd-8472-f68790117238.pem",
+      "url": "https://vmc.digicert.com/9e57aa28-3230-463f-b92e-ba8cd5612c17.pem",
       "status_code": 200,
       "valid": true
     },
     "issues_found": [],
-    "valid": true
+    "valid": true,
+    "declined": false,
+    "organizationalDomain": "ebay.com",
+    "policySource": "domain"
   }
 }
 ```
