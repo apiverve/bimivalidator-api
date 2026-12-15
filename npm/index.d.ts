@@ -25,16 +25,19 @@ declare module '@apiverve/bimivalidator' {
 
 
   interface BIMIRecordValidatorData {
-      host:             null | string;
-      bimiHost:         null | string;
-      hasBimiRecord:    boolean | null;
-      bimiRecord:       null | string;
-      bimiRecordsCount: number | null;
-      version:          null | string;
-      svgLogo:          SVGLogo;
-      vmcCertificate:   SVGLogo;
-      issuesFound:      any[];
-      valid:            boolean | null;
+      host:                 null | string;
+      bimiHost:             null | string;
+      hasBimiRecord:        boolean | null;
+      bimiRecord:           null | string;
+      bimiRecordsCount:     number | null;
+      version:              null | string;
+      svgLogo:              SVGLogo;
+      vmcCertificate:       SVGLogo;
+      issuesFound:          any[];
+      valid:                boolean | null;
+      declined:             boolean | null;
+      organizationalDomain: null | string;
+      policySource:         null | string;
   }
   
   interface SVGLogo {
