@@ -61,6 +61,15 @@ namespace APIVerve.API.BIMIRecordValidator
 
         [JsonProperty("valid")]
         public bool? Valid { get; set; }
+
+        [JsonProperty("declined")]
+        public bool? Declined { get; set; }
+
+        [JsonProperty("organizationalDomain")]
+        public string OrganizationalDomain { get; set; }
+
+        [JsonProperty("policySource")]
+        public string PolicySource { get; set; }
     }
 
     public partial class SvgLogo
