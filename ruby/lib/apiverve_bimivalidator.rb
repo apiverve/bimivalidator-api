@@ -4,6 +4,6 @@ require_relative "apiverve_bimivalidator/client"
 
 module APIVerve
   module Bimivalidator
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
